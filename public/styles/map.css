@@ -1,0 +1,23 @@
+/* Map Pages */
+
+#viewMapContent{
+    min-width: 50%;
+    max-width: 90%;
+    max-height: min-content;
+}
+
+.my-col {
+    justify-content: left;
+    justify-items: left;
+}
+
+.my-row {
+    margin-top: 10px;
+    width: 100%;
+    gap: 12px;
+}
+
+.img-fluid{
+    width: 100%;
+    object-fit: fill;
+}

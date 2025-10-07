@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons">
+    <link rel="stylesheet" href="../styles/bootstrap-material-design.min.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/map.css">
+    <link rel="stylesheet" href="../styles/settings.css">
+    <title>Map Creator</title>
+
+</head>
+
+
+
+<body>
+
+    <!-- Page Contents -->
+    <div id="createMapPage" class="container page-container">
+
+        <div id="viewMapContent" class="mx-auto transparentBlackBox noMargin">
+
+            <div class="my-col">
+                <!-- <div class="h-list-label" style="align-self: flex-start;">Map Name Placeholder</div> -->
+                <div id="img-container" class="my-row">
+                    <img id="mapImg" class="img-fluid" src="">
+                </div>
+                <div class="my-row">
+                    <div class="my-col">
+                        <div>Width: </div>
+                    </div>
+                    <div class="my-col">
+                        <div> <input type="number" id="widthInput" placeholder="0" class="pageInput noMargin"> </div>
+                    </div>
+                    <div class="my-col">
+                        <div>Length: </div>
+                    </div>
+                    <div class="my-col">
+                        <div> <input type="number" id="lengthInput" placeholder="0" class="pageInput noMargin"> </div>
+                    </div>
+                </div>
+                
+                <div id="mapNotReady" class="errorMessage tMargin">Please select a file.</div>
+                <div id="noWidth" class="errorMessage tMargin">Please enter a width.</div>
+                <div id="noLength" class="errorMessage tMargin">Please enter a length.</div>
+
+                <div class="my-row" style="width: 100%;">
+                    <button type="button" id="cancelButton" class="btn teal pageButton">CANCEL</button>
+                    <button type="button" id="nextButton" class="btn teal pageButton">next</button>
+                </div>
+                <div id="fileUploaded" class="errorMessage">File already uploaded.</div>
+                <button type="button" id="uploadFileButtonCreateMap" class="btn teal pageButton">Select a File</button>
+                <input id="inputFileCreateMap" type="file" hidden>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="../scripts/jquery.min.js"></script>
+    <script src="../scripts/popper.js"></script>
+    <script src="../scripts/bootstrap-material-design.js"></script>
+    <script>$("body").bootstrapMaterialDesign();</script>
+    <script src="../scripts/nav.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-app.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-analytics.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-auth.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-firestore.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-storage.js"></script>
+    <script src="/__/firebase/init.js"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/settings.js"></script>
+
+</body>

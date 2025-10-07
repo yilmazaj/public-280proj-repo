@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons">
+    <link rel="stylesheet" href="../styles/bootstrap-material-design.min.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/homepage.css">
+    <link rel="stylesheet" href="../styles/settings.css">
+    <title>Map Creator</title>
+
+</head>
+
+
+
+<body>
+
+    <div id="navigationBar"></div>
+    <div id="settingsDrawer"></div>
+
+    <!-- Home Page -->
+    <div id="homePage" class="page-container container">
+
+        <!-- Map Display -->
+        <div class="mx-auto transparentBlackBox h-list-container" data-toggle="modal" data-target="#inputDialog">
+            <div class="h-list-label">My Maps:</div>
+            <div class="my-row" style="overflow-x: auto;">
+                <a class="h-list-element my-col btn" href="/pages/createmappage.html">
+                    <i class="material-icons h-list-img">add_circle</i>
+                    <h5>Create Map</h5>
+                </a>
+                <div id="homePageMapList" class="my-row"></div>
+            </div>
+        </div>
+
+        <br>
+
+        <!-- Campaign Display -->
+        <div class="mx-auto transparentBlackBox h-list-container">
+            <div class="h-list-label">My Campaigns:</div>
+            <div class="my-row" style="overflow-x: auto;">
+                <a class="h-list-element my-col btn" href="/pages/joincampaignpage.html">
+                    <i class="material-icons h-list-img">add_circle</i>
+                    <h5>Create/Join</h5>
+                </a>
+                <div id="homePageCampaignList" class="my-row"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1 Button notification dialog -->
+    <div class="modal" id="notificationModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modal title</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <hr>
+                    <p>Modal body text goes here.</p>
+                    <hr>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn teal" data-dismiss="modal">Okay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2 button confirmation dialog -->
+    <div class="modal" id="confirmationModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modal title</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <hr>
+                    <p>Modal body text goes here.</p>
+                    <hr>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn red" data-dismiss="modal">CANCEL</button>
+                    <button type="button" class="btn teal" data-dismiss="modal">Okay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Button options dialog -->
+    <div class="modal" id="optionsModal" tabindex="-1" role="dialog">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Modal title</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body bMargin">
+                    <hr class="small-margin-vertical">
+                    <button type="button" class="btn teal noMargin" data-dismiss="modal">CANCEL</button>
+                    <hr class="small-margin-vertical">
+                    <button type="button" class="btn teal noMargin" data-dismiss="modal">Okay</button>
+                    <hr class="small-margin-vertical">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- input dialog -->
+    <div class="modal" id="inputModal" tabindex="-1" role="dialog" aria-labelledby="inputModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">New message</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body bMargin">
+                    <hr class="bMargin">
+                    <span> <input type="text" id="input1" class="bMargin modal-input"></span>
+                    <span> <input type="text" id="input1" class="modal-input"></span>
+                    <hr class="bMargin">
+                    <button type="button" class="btn teal noMargin" data-dismiss="modal">Okay</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../scripts/jquery.min.js"></script>
+    <script src="../scripts/popper.js"></script>
+    <script src="../scripts/bootstrap-material-design.js"></script>
+    <script> $("body").bootstrapMaterialDesign();</script>
+    <script src="../scripts/nav.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-app.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-analytics.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-auth.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-firestore.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-storage.js"></script>
+    <script src="/__/firebase/init.js"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/settings.js"></script>
+
+</body>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons">
+    <link rel="stylesheet" href="../styles/bootstrap-material-design.min.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <title>Map Creator</title>
+
+</head>
+
+
+
+<body>
+
+    <!-- Page Contents -->
+    <div id="createAccountPage" class="container page-container">
+
+        <!-- Create Account Form -->
+        <div id="createAccountWindow" class="pageContent mx-auto transparentBlackBox text-center">
+
+            <h1 class="pageName">CREATE ACCOUNT</h1>
+            <div id="noUsername" class="errorMessage">Please enter a username.</div>
+            <div id="passwordTooShort" class="errorMessage">Password must be at least 6 characters.</div>
+            <div id="passwordsMismatch" class="errorMessage">Passwords must match.</div>
+            <div id="emailInUse" class="errorMessage">Email is already in use.</div>
+            <div id="emailInvalid" class="errorMessage">Invalid email.</div>
+            <input type="text" id="usernameInput" placeholder="Username" class="pageInput">
+            <input type="email" id="emailInput" placeholder="Email" class="pageInput">
+            <input type="password" id="passwordInput" placeholder="Password" class="pageInput">
+            <input type="password" id="confirmPasswordInput" placeholder="Confirm password" class="pageInput">
+            <button id="createAccountButton" type="button" class="btn teal">Register</button>
+            <br>
+            <a href="../index.html" id="toLoginForm" class="link">Back to Sign In</a>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="../scripts/jquery.min.js"></script>
+    <script src="../scripts/popper.js"></script>
+    <script src="../scripts/bootstrap-material-design.js"></script>
+    <script>$("body").bootstrapMaterialDesign();</script>
+    <script src="/__/firebase/7.18.0/firebase-app.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-analytics.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-auth.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-firestore.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-storage.js"></script>
+    <script src="/__/firebase/init.js"></script>
+    <script src="../scripts/main.js"></script>
+
+</body>
+
+</html>

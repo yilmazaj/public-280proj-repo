@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Material+Icons">
+    <link rel="stylesheet" href="../styles/bootstrap-material-design.min.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/settings.css">
+    <title>Map Creator</title>
+
+</head>
+
+
+
+<body>
+
+    <!-- Page Contents -->
+    <div id="editCampaignPlayerPage" class="container page-container">
+
+        <!-- Campaign Page Label -->
+        <div id="campaignPagePlayerLabel" class="pageLabel mx-auto transparentBlackBox">
+
+            <div class="my-row"><h1 id="campaignName"></h1></div>
+            <div class="my-row"><p id="joinCode" style="font-size: 0.8em;"></p></div>
+            <div class="my-row"><p id="campaignDescription"></p></div>
+
+        </div>
+
+        <!-- Campaign Page -->
+        <div id="editCampaignPlayerContent" class="pageContent mx-auto transparentBlackBox">
+
+            <div class="my-col">
+                <div class="h-list-label" style="align-self: flex-start; margin-bottom: 5px;">DM:</div>
+                <!-- DM card here -->
+                <div id="DMList" style="width:100%"></div>
+
+                <div class="h-list-label" style="align-self: flex-start; margin-bottom: 5px;">Players:</div>
+                <!-- Player cards here -->
+                <div id="playerList" style="width:100%"></div>
+
+                <br>
+
+                <!-- Edit buttons here -->
+                <div class="my-row" style="width: 100%; gap:12px">
+                    <button type="button" id="cancelButton" class="btn red pageButton">CANCEL</button>
+                    <button type="button" id="saveButton" class="btn teal pageButton">SAVE</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="../scripts/jquery.min.js"></script>
+    <script src="../scripts/popper.js"></script>
+    <script src="../scripts/bootstrap-material-design.js"></script>
+    <script>$("body").bootstrapMaterialDesign();</script>
+    <script src="../scripts/nav.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-app.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-analytics.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-auth.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-firestore.js"></script>
+    <script src="/__/firebase/7.18.0/firebase-storage.js"></script>
+    <script src="/__/firebase/init.js"></script>
+    <script src="../scripts/main.js"></script>
+    <script src="../scripts/settings.js"></script>
+
+</body>

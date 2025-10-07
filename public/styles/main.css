@@ -1,0 +1,270 @@
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Universal Formatting */
+body {
+    height: min-content;
+    background-image: url("https://firebasestorage.googleapis.com/v0/b/map-creator-project.appspot.com/o/backgroundImage.png?alt=media&token=2b80bef8-6974-4385-9a5e-116a7e535e0a");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: -apple-system, BlinkMacSystemFont;
+}
+
+.modal-dialog {
+    width: fit-content;
+    min-width: 300px;
+    color:black;
+}
+
+.modal-input {
+    border: none;
+    background-color: #00000010;
+    width: 100%;
+}
+
+.modal-content .modal-body{
+    padding: 0px 24px;
+    border-top: black;
+}
+
+.modal-body>button {
+    width: 100%;
+}
+
+.modal-content hr {
+    border-top: 2px solid #00000079;
+}
+
+.modal-title {
+    line-height: 25px;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+.modal-footer {
+    gap: 10px;
+}
+
+
+.link {
+    font-weight: bold;
+    color:lightblue;
+}
+
+.pageContent {
+    width: 90%;
+    max-width: 400px;
+}
+
+.pageLabel {
+    width: 90%;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.pageName {
+    font-size: 28pt;
+    width: 100%;
+}
+
+.pageInput {
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+.pageButton {
+    width: 90%;
+    max-width: 250px;
+    margin-bottom: 10px;
+}
+
+.errorMessage {
+    background-color:rgba(137, 7, 7, 0.8); 
+    color:white; 
+    display: none;
+    margin-bottom:10px;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Webkit */ 
+::-webkit-scrollbar {
+    height: 15px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 6px grey; 
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    background: rgba(143, 143, 143, 0.8); 
+    -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.74); 
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Style Choices */
+.transparentBlackBox {
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    border: 3px solid white;
+    padding: 10px 10px;
+}
+
+.noPads {
+    padding: 0px;
+}
+
+.smallPads {
+    padding: 5px;
+}
+
+.noMargin {
+    margin: 0px;
+}
+
+.bMargin {
+    margin-bottom: 10px;
+}
+
+.tMargin {
+    margin-top: 10px;
+}
+
+.small-margin-vertical {
+    margin: 5px 0px;
+}
+
+.hideElement {
+    display: none;
+}
+
+.teal {
+    background-color: #51A3A8;
+}
+
+.red {
+    background-color: rgb(245, 132, 132);
+}
+
+.grey {
+    background-color: rgb(169, 166, 166);
+}
+
+.h-list-label {
+    border-bottom: 2px solid white;
+    font-size: large;
+    text-align: left;
+    width: 70%;
+    flex: 1 0 0;
+}
+
+#playerCard {
+    width:100%; 
+    justify-content: left; 
+    text-align: left;
+    font-size: 1.4em;
+}
+
+#playerCard img{
+    width:40px;
+    min-width:40px;
+    height:40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Navigation Bar */ 
+.navbar {
+    background-color: rgba(0, 0, 0, 0.7);
+    font-family: -apple-system, BlinkMacSystemFont;
+    color: white;
+}
+
+.navbar .btn {
+    text-align: center;
+    line-height: 100%;
+    font-size: 1em;
+    color: white;
+    margin: 0;
+    padding: 10px 15px;
+}
+
+#navText {
+    margin: 0;
+    padding: 3px 0;
+}
+
+#navText i {
+    font-size: 1.2em;
+    vertical-align: text-bottom;
+    margin-right: 8px;
+}
+
+#navIconsMin{
+    background-color: transparent;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Page Contents */
+.page-container {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.my-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.my-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 5px;
+}
+
+/* ///////////////////////////////////////////////////////////////////////////////////////// */
+
+/* Media Queries */
+/* Smallest pixel width I have to worry about is 380px */
+@media (max-width: 576px){
+
+    #navText {
+        display: none;
+    }
+
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    
+   #navIconsExt {
+        display: none;
+    }
+
+
+   #navText {
+        display: normal;
+    }
+
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) {
+
+}
